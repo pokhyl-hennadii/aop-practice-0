@@ -1,0 +1,4 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\homework1\home_work1.py
+13
+
+Process finished with exit code 0
