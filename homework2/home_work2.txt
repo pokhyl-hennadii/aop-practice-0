@@ -1,0 +1,8 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\homework2\home_work2.py
+Початковий стан: 0 0b0
+Крок 1 (надано READ і WRITE): 3 0b11
+Крок 2 (є право EXECUTE?): False
+Крок 3 (вилучено WRITE): 1 0b1
+Крок 4 (перемкнуто READ): 0 0b0
+
+Process finished with exit code 0
