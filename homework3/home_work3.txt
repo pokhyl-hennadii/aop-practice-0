@@ -1,0 +1,4 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\homework3\home_work3.py
+Максимальна довжина шматка: 7
+
+Process finished with exit code 0
