@@ -1,6 +1,0 @@
-C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\practice2\practice2.py
-Завдання 1: [10, 20, 34, 76, 98]
-Завдання 2: індекс 76 => 3; індекс 50 => -1
-Завдання 3: ['A', 'B', 'C', 'D', 'E', 'F']
-
-Process finished with exit code 0
