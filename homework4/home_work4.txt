@@ -1,0 +1,4 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\homework4\home_work4.py
+Linked list: 5 -> 20
+
+Process finished with exit code 0
