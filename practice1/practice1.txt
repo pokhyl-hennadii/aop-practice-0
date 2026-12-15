@@ -1,0 +1,6 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\practice1\practice1.py
+Завдання 1: n = 479 => сума = 20, is_valid = True
+Завдання 2: count_passed([95, 55, 105, 74, -5, 60]) => 3
+Завдання 3: Олена: 85 | True
+
+Process finished with exit code 0
