@@ -1,0 +1,4 @@
+C:\Users\Gennadiy\PycharmProjects\aop-practice-0\.venv\Scripts\python.exe C:\Users\Gennadiy\PycharmProjects\aop-practice-0\homework5\home_work5.py
+Найкоротші відстані: {'A': 0, 'B': 3, 'C': 5, 'D': 1, 'E': 9}
+
+Process finished with exit code 0
